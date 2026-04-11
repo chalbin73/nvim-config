@@ -10,10 +10,11 @@ require("flash").setup({
     }
 })
 
-vim.keymap.set({ "n", "x", "o" }, "s", function() require("flash").jump() end)
-vim.keymap.set({ "n", "x", "o" }, "S", function() require("flash").treesitter() end)
-vim.keymap.set({ "o" }, "r", function() require("flash").remote() end)
-vim.keymap.set({ "o", "x" }, "R", function() require("flash").treesitter_search() end)
-vim.keymap.set({ "c" }, "<c-s>", function() require("flash").toggle() end)
+Flash = require("flash")
+vim.keymap.set({ "n", "x", "o" }, "s", function() Flash.jump() end)
+vim.keymap.set({ "n", "x", "o" }, "S", function() Flash.treesitter() end)
+vim.keymap.set({ "o" }, "r", function() Flash.remote() end)
+vim.keymap.set({ "o", "x" }, "R", function() Flash.treesitter_search() end)
+vim.keymap.set({ "c" }, "<c-s>", function() Flash.toggle() end)
 
 
